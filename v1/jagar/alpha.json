@@ -3,8 +3,132 @@
   "product": "SolOS",
   "device": "jagar",
   "channel": "alpha",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-30",
   "releases": [
+    {
+      "version": "1.0.18-alpha.10.38",
+      "date": "2026-12-01",
+      "title": "What's new in 10.38",
+      "sections": [
+        {
+          "type": "important",
+          "title": "Important",
+          "items": [
+            "To save battery, Wi-Fi now turns off about 10 minutes after your tablet goes to sleep and comes back when you wake it. Messages from apps come in shortly after you wake it, or at its daily sync at 4:15 AM; alarms and timers still go off on time. You can change this in Settings > Battery > Standby & background sync.",
+            "The bottom-right corner no longer opens notifications. To see them, hold a slot in the quick menu and pick Notifications from Shortcuts.",
+            "If you turn on Wireless debugging in Developer options, it now stays on after a restart and on any Wi-Fi network, and computers you’ve allowed keep access until you revoke them there. Turn it off when you don’t need it."
+          ]
+        },
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "A new lock screen with two layouts: Top shows a small time and date at the top left, your music beside them while it plays and your next alarm at the bottom; Dial shows a large clock face in the middle. Pick one in Customization > Wallpaper > Lock screen layout. They replace the old clock faces and clock positions, and every tablet starts on Top.",
+            "Quick-menu slots now hold shortcuts as well as apps: Notifications, Home, Screen recording, Alarm, a Timer that counts down, and any quick-menu control such as Wi-Fi or Dark mode; hold a slot and pick from Shortcuts.",
+            "When you take a screenshot, a thin ink line traces the edge of the screen, and Edit on the screenshot card lets you draw on it with your pen right away; Done saves your marks onto the screenshot.",
+            "Select text in an app to find Ask AI, Send to notebook and Read aloud in its menu; other apps’ extra actions, such as Translate, no longer appear there.",
+            "Settings search now understands what you mean, not only the exact words of a setting.",
+            "Mic enhancer makes your voice louder and crisper in every app and lowers background noise in recordings; it is on by default, and you can turn it or its noise reduction off in Settings > Sound > Sound enhancement > Mic enhancer.",
+            "Wireless Doctor, a new page in Settings, checks your Wi-Fi and Bluetooth connections and helps fix them, for example by reconnecting Wi-Fi or opening a network’s sign-in page.",
+            "Standby & background sync, in Settings > Battery, lets you choose how long Wi-Fi stays on after your tablet sleeps and how often it syncs in the background.",
+            "Install an update from a file: tap Install from a file in the menu of Daylight Updates, or share or open the .zip file with Daylight Updates.",
+            "Alarms in the Clock app now ring even when your tablet is switched off: it turns itself on shortly before the alarm."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Your tablet uses less battery while it sleeps.",
+            "Software Update is now called Daylight Updates, with plainer words.",
+            "Release notes have a new look, with the full text on every card: the main changes come first as cards, and a tap opens one.",
+            "Update downloads pick up again by themselves after a Wi-Fi drop.",
+            "With Install updates automatically on, updates can now install overnight while your tablet isn’t charging, as long as it has enough battery.",
+            "Your tablet won’t restart for an automatic update in the hours before an alarm.",
+            "When you plug in a tablet that is off, it now shows the Daylight logo and then an animated sun with the battery percentage.",
+            "The lock screen no longer shows notifications.",
+            "The notification sheet opens from the bottom of the screen, with a count, a Clear all button and one short row for each notification.",
+            "While something plays, the bottom of the quick menu shows it, with buttons to pause and skip.",
+            "When a timer is running, pulling the quick menu down a little shows the time left beside the battery.",
+            "A new share sheet slides up across the bottom of the screen, with Copy, Print and Edit at the top.",
+            "The split-screen app picker has a new look that matches the quick menu’s shortcut picker.",
+            "The brightness slider in the quick menu and the brightness keys have finer steps above 10%.",
+            "Settings > Display has brightness and amber sliders.",
+            "Bluetooth keyboards and headphones connect and wake more reliably.",
+            "Bluetooth headphones’ microphones are now used only for calls; other recordings use the tablet’s own microphone.",
+            "Work and school Wi-Fi, such as eduroam, is easier to set up, and the Wi-Fi list says why a network didn’t connect.",
+            "Calls in apps such as Google Meet send your voice in higher quality, with a new echo canceller.",
+            "The microphone starts faster, and sounds from the speaker start and stop without clicks.",
+            "Some built-in apps are now compiled ahead of time, so they start faster.",
+            "Settings > Battery shows more accurately which apps used your battery.",
+            "After this update, light and dark mode is set to Auto once; you can choose another mode again in the quick menu.",
+            "Battery saver is gone, and it is turned off if it was on.",
+            "The taskbar always shows pictures of your open apps.",
+            "Other apps use Android’s standard font again, while Daylight’s own screens keep the Arizona font.",
+            "Auto-brightness follows changes in light more quickly.",
+            "Alpha builds show a small build label in the bottom-left corner, in screenshots too; you can turn it off in Settings > System.",
+            "An update keeps the screen size you chose.",
+            "A new dictation service that turns speech into text is built in, ready for upcoming apps; no app uses it yet."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed Report a bug asking for the microphone when you hadn’t held the mic button.",
+            "Fixed bug report files showing up as books in reading apps.",
+            "Fixed the tablet going back to the recovery screen after you leave adb sideload."
+          ]
+        },
+        {
+          "type": "known_issues",
+          "title": "Known issues",
+          "items": [
+            "The orange button may not wake your tablet after it has been asleep for a while; press the power button instead.",
+            "The first Settings search after a restart can come back empty; search again.",
+            "In Wireless Doctor, the Universal Anycasting switch and its options don’t do anything yet."
+          ]
+        }
+      ],
+      "features": [
+        {
+          "title": "Lock screen layouts",
+          "text": "A new lock screen with your music and next alarm.",
+          "more": "Pick Top or Dial in Customization > Wallpaper > Lock screen layout.",
+          "covers": "A new lock screen with two layouts: Top shows a small time and date at the top left, your music beside them while it plays and your next alarm at the bottom; Dial shows a large clock face in the middle. Pick one in Customization > Wallpaper > Lock screen layout. They replace the old clock faces and clock positions, and every tablet starts on Top."
+        },
+        {
+          "title": "Quick menu shortcuts",
+          "text": "Put Notifications, Alarm or a Timer in the quick menu.",
+          "more": "Hold a slot in the quick menu and pick from Shortcuts. A running timer counts down right in its slot.",
+          "covers": "Quick-menu slots now hold shortcuts as well as apps: Notifications, Home, Screen recording, Alarm, a Timer that counts down, and any quick-menu control such as Wi-Fi or Dark mode; hold a slot and pick from Shortcuts."
+        },
+        {
+          "title": "Screenshot markup",
+          "text": "Draw on a screenshot with your pen right after taking it.",
+          "more": "Tap Edit on the screenshot card. Done saves your marks onto the screenshot.",
+          "covers": "When you take a screenshot, a thin ink line traces the edge of the screen, and Edit on the screenshot card lets you draw on it with your pen right away; Done saves your marks onto the screenshot."
+        },
+        {
+          "title": "Text menu",
+          "text": "Select text to ask AI, note it or hear it read aloud.",
+          "more": "Ask AI, Send to notebook and Read aloud are in the menu when you select text.",
+          "covers": "Select text in an app to find Ask AI, Send to notebook and Read aloud in its menu; other apps’ extra actions, such as Translate, no longer appear there."
+        },
+        {
+          "title": "Standby battery",
+          "text": "Your tablet uses less battery while it sleeps.",
+          "more": "Wi-Fi turns off while it sleeps and comes back when you wake it. Choose how in Settings > Battery > Standby & background sync.",
+          "covers": "Your tablet uses less battery while it sleeps."
+        },
+        {
+          "title": "Daylight Updates",
+          "text": "Software Update has a new name and plainer words.",
+          "more": "Release notes are at the bottom of its screen, and Install from a file is in its menu.",
+          "covers": "Software Update is now called Daylight Updates, with plainer words."
+        }
+      ]
+    },
     {
       "version": "1.0.18-alpha.10.34",
       "date": "2026-11-24",
