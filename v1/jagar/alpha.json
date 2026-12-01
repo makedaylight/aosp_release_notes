@@ -52,7 +52,6 @@
             "When a timer is running, pulling the quick menu down a little shows the time left beside the battery.",
             "A new share sheet slides up across the bottom of the screen, with Copy, Print and Edit at the top.",
             "The split-screen app picker has a new look that matches the quick menu’s shortcut picker.",
-            "Taps and pen strokes near the top edge of the screen, such as on Google Chrome’s tabs, now reach your app, and pulling down from the top still works as before.",
             "The brightness slider in the quick menu and the brightness keys have finer steps above 10%.",
             "Settings > Display has brightness and amber sliders.",
             "Bluetooth keyboards and headphones connect and wake more reliably.",
@@ -78,7 +77,6 @@
           "items": [
             "Fixed Report a bug asking for the microphone when you hadn’t held the mic button.",
             "Fixed bug report files showing up as books in reading apps.",
-            "Fixed the first pull down from the top of the screen being missed right after you swipe to unlock.",
             "Fixed the tablet going back to the recovery screen after you leave adb sideload."
           ]
         },
