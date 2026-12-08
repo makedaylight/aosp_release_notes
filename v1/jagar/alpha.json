@@ -6,6 +6,51 @@
   "updatedAt": "2026-12-08",
   "releases": [
     {
+      "version": "1.1.1-beta.10.50",
+      "date": "2026-12-08",
+      "title": "1.1.1 beta",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.1.1 brings everything in 1.1 plus the changes below.",
+            "Files and Preview are updated: a better file picker, Open with, and sharing from Files."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Fixed typing apostrophes and words with three of the same letter in a row on the keyboard."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.1.1-internal.10.50",
+      "date": "2026-12-08",
+      "title": "1.1.1 internal",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.1.1 brings everything in 1.1 plus the changes below.",
+            "Reader brings over your documents from the old Reader app when you scan for files, and its Settings show what came over."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "On the Home screen, the old library app is now called Legacy Reader.",
+            "Fixed typing apostrophes and words with three of the same letter in a row on the keyboard."
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.1.0-beta.10.49",
       "date": "2026-12-08",
       "title": "1.1 beta",
