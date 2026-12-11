@@ -3,8 +3,224 @@
   "product": "SolOS",
   "device": "jagar",
   "channel": "alpha",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "releases": [
+    {
+      "version": "1.2.2-beta.10.54",
+      "date": "2026-12-10",
+      "title": "1.2.2 beta",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2.2 brings everything in 1.2.1, including its taskbar change (the taskbar now comes up only after a short pause), plus the changes below.",
+            "If you came from SolOS 0.9.9, much more is new for you, such as the new Home screen, the quick menu and Note Overlay: the earlier releases below describe it.",
+            "When you tap a PDF or picture, it now opens straight in Daylight Preview instead of showing an \"Open with\" list.",
+            "The share menu has its action buttons along the bottom, and Quick Share has a new icon.",
+            "Split screen looks cleaner when you put two apps side by side.",
+            "Daylight Updates is now called Software Updates."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Reader (New): book covers in the library stay visible while files download.",
+            "Reader (New): in Dynamic text, the margin you choose now also changes the page when the tablet is on its side.",
+            "The on-screen keyboard's emoji picker is easier to read in dark mode, and its clipboard can be filtered by All, Images, Text or Links.",
+            "The top card in Software Updates is now labeled Version instead of Build.",
+            "Built in: Reader (New) 2026.12.10.2, keyboard 2026.12.10.2."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.2-internal.10.54",
+      "date": "2026-12-10",
+      "title": "1.2.2 internal",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2.2 brings everything in 1.2.1, including its taskbar change (the taskbar now comes up only after a short pause), plus the changes below.",
+            "When you tap a PDF or picture, it now opens straight in Daylight Preview instead of showing an \"Open with\" list.",
+            "The share menu has its action buttons along the bottom, and Quick Share has a new icon.",
+            "Split screen looks cleaner when you put two apps side by side.",
+            "Daylight Updates is now called Software Updates."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Reader (New): book covers in the library stay visible while files download.",
+            "Reader (New): in Dynamic text, the margin you choose now also changes the page when the tablet is on its side.",
+            "The on-screen keyboard's emoji picker is easier to read in dark mode, and its clipboard can be filtered by All, Images, Text or Links.",
+            "The top card in Software Updates is now labeled Version instead of Build.",
+            "Built in: Reader (New) 2026.12.10.2, keyboard 2026.12.10.2."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.1-beta.10.53",
+      "date": "2026-12-10",
+      "title": "1.2.1 beta",
+      "sections": [
+        {
+          "type": "important",
+          "title": "Important",
+          "items": [
+            "The taskbar gesture has changed: the taskbar now comes up only after a short pause. Swipe up from the bottom edge and pause for a moment; a quick swipe up still goes Home."
+          ]
+        },
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2.1 brings everything in 1.2 plus the changes listed here.",
+            "If you came from SolOS 0.9.9, much more is new for you, such as the new Home screen, the quick menu and Note Overlay: the earlier releases below describe it."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Built in: Brightness Lab 2026.12.09.2, Reader 2026.12.09.1, Store 2026.12.09.1."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed a double press of the power button from sleep sometimes opening Daylight Accounts."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.1-internal.10.53",
+      "date": "2026-12-10",
+      "title": "1.2.1 internal",
+      "sections": [
+        {
+          "type": "important",
+          "title": "Important",
+          "items": [
+            "The taskbar gesture has changed: the taskbar now comes up only after a short pause. Swipe up from the bottom edge and pause for a moment; a quick swipe up still goes Home."
+          ]
+        },
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2.1 brings everything in 1.2 plus the changes listed here."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Built in: Home 2026.12.10.1, Note Overlay 2026.12.10.1, Reader 2026.12.09.1, Store 2026.12.09.1."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed a double press of the power button from sleep sometimes opening Daylight Accounts."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.0-beta.10.52",
+      "date": "2026-12-09",
+      "title": "1.2 beta",
+      "sections": [
+        {
+          "type": "important",
+          "title": "Important",
+          "items": [
+            "If you used Niagara or another home screen app, your tablet moves you to the SolOS home screen once after this update.",
+            "The AI chat (HUD) is set to the Sonnet 5 model once after this update. If you had chosen another model, choose it again."
+          ]
+        },
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2 brings everything in 1.1.2 plus the changes listed here.",
+            "If you came from SolOS 0.9.9, much more is new for you, such as the new Home screen, the quick menu and Note Overlay: the earlier releases below describe it.",
+            "High contrast text is a new switch in Settings > Accessibility.",
+            "Wi-Fi settings work more like standard Android: you can edit a saved network without losing its settings, and you can choose certificates for work or school networks."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "The time zone is now set by hand only: choose it in Settings > Date & time and it applies right away.",
+            "Settings > Battery no longer shows a time-left estimate; the battery status stays.",
+            "A Wi-Fi network's details show more about the network, such as its sign-in page, with one DNS server per line.",
+            "Sharing a Wi-Fi password now asks for your PIN first.",
+            "Built in: Home 2026.12.09.2, HUD 2026.12.09.2."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed setup and the tutorial offer being skipped on tablets that update from SolOS 0.9.9."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.0-internal.10.52",
+      "date": "2026-12-09",
+      "title": "1.2 internal",
+      "sections": [
+        {
+          "type": "important",
+          "title": "Important",
+          "items": [
+            "If you used Niagara or another home screen app, your tablet moves you to the SolOS home screen once after this update.",
+            "The AI chat (HUD) is set to the Sonnet 5 model once after this update. If you had chosen another model, choose it again."
+          ]
+        },
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2 brings everything in 1.1.2 plus the changes listed here.",
+            "High contrast text is a new switch in Settings > Accessibility.",
+            "Wi-Fi settings work more like standard Android: you can edit a saved network without losing its settings, and you can choose certificates for work or school networks."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "The time zone is now set by hand only: choose it in Settings > Date & time and it applies right away.",
+            "Settings > Battery no longer shows a time-left estimate; the battery status stays.",
+            "A Wi-Fi network's details show more about the network, such as its sign-in page, with one DNS server per line.",
+            "Sharing a Wi-Fi password now asks for your PIN first.",
+            "Internal builds only: the build version watermark now also shows in the top-right corner of the screen.",
+            "Built in: Home 2026.12.09.2, HUD 2026.12.09.2, Brightness Lab 2026.12.09.2."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed setup and the tutorial offer being skipped on tablets that update from SolOS 0.9.9."
+          ]
+        }
+      ]
+    },
     {
       "version": "1.1.2-beta.10.51",
       "date": "2026-12-09",
