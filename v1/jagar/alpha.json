@@ -6,6 +6,80 @@
   "updatedAt": "2026-12-11",
   "releases": [
     {
+      "version": "1.2.3-beta.10.55",
+      "date": "2026-12-11",
+      "title": "1.2.3 beta",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2.3 brings everything in 1.2.2 plus the changes below.",
+            "If you came from SolOS 0.9.9, much more is new for you, such as the new Home screen, the quick menu and Note Overlay: the earlier releases below describe it.",
+            "The \"Open with\" list now shows every app in one list with a check mark: the app you used last comes first and is already checked, and Always and Just once open the checked app.",
+            "Date and time pickers in SolOS and Daylight apps have a new SolOS look, with larger days in the calendar."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "The other apps in the \"Open with\" list are ordered by how much you have used them lately instead of A to Z, and for a web link, apps made for that link come before browsers.",
+            "With the stylus, menus in Settings and other SolOS screens are now as large as they are for touch, and no longer highlight as the pen hovers over them.",
+            "Built in: Software Updates 1.6.8; the on-screen keyboard stays at 2026.12.10.2."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed dialogs with no background and menus with white text on white in apps from other developers: these apps now keep their standard Android dialogs and menus, and the SolOS look for dialogs and menus is used only in SolOS and Daylight apps, including the built-in web apps.",
+            "Fixed some dialogs in SolOS and Daylight apps showing with no background, an off-center title or buttons you could not see.",
+            "Fixed an update taking four taps to install instead of two in some cases, such as right after the tablet wakes up or when a newer update has just replaced the one on screen (this update is still installed by the Software Updates version already on your tablet, so the fix shows from the next update on).",
+            "Fixed Settings sometimes crashing because its search used too much memory.",
+            "Fixed some menu items in Settings and other SolOS screens doing nothing when clicked with a mouse."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.2.3-internal.10.55",
+      "date": "2026-12-11",
+      "title": "1.2.3 internal",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.2.3 brings everything in 1.2.2 plus the changes below.",
+            "The \"Open with\" list now shows every app in one list with a check mark: the app you used last comes first and is already checked, and Always and Just once open the checked app.",
+            "Date and time pickers in SolOS and Daylight apps have a new SolOS look, with larger days in the calendar."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "The other apps in the \"Open with\" list are ordered by how much you have used them lately instead of A to Z, and for a web link, apps made for that link come before browsers.",
+            "With the stylus, menus in Settings and other SolOS screens are now as large as they are for touch, and no longer highlight as the pen hovers over them.",
+            "Home 2026.12.11.1: a video wallpaper now stops while Home is in the background or the screen is off, and continues from the last frame when you come back.",
+            "Built in: Home 2026.12.11.1, Software Updates 1.6.8; the on-screen keyboard stays at 2026.12.10.2."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed dialogs with no background and menus with white text on white in apps from other developers: these apps now keep their standard Android dialogs and menus, and the SolOS look for dialogs and menus is used only in SolOS and Daylight apps, including the built-in web apps.",
+            "Fixed some dialogs in SolOS and Daylight apps showing with no background, an off-center title or buttons you could not see.",
+            "Fixed an update taking four taps to install instead of two in some cases, such as right after the tablet wakes up or when a newer update has just replaced the one on screen (this update is still installed by the Software Updates version already on your tablet, so the fix shows from the next update on).",
+            "Fixed Settings sometimes crashing because its search used too much memory.",
+            "Fixed some menu items in Settings and other SolOS screens doing nothing when clicked with a mouse."
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.2.2-beta.10.54",
       "date": "2026-12-10",
       "title": "1.2.2 beta",
