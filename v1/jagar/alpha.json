@@ -3,8 +3,193 @@
   "product": "SolOS",
   "device": "jagar",
   "channel": "alpha",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-23",
   "releases": [
+    {
+      "version": "1.3.3-beta.10.65",
+      "date": "2026-12-23",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.3.3 brings everything in 1.3.2, plus the changes below.",
+            "If you came from SolOS 0.9.9, you'll also find a new Home screen, the quick menu and Notebook.",
+            "Daily Notes opens on a new page for today the first time you open it each day, then opens where you left off.",
+            "Drag any corner of a text box in Notebook to change its width and height at once."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Tap \"No thanks\" to skip importing favorites during setup; Home no longer shows a pop-up about it, and you can still import them in Customization > System.",
+            "During first-time setup, Skip appears if you stay on an interactive step of the three-buttons lesson for 20 seconds, and Exit appears if you go back to the Start page.",
+            "Exit or skip right away when you open the tutorial from the Tutorial app.",
+            "Once you finish setup and the tutorial, update pop-ups can appear as soon as your unlocked tablet finds an update.",
+            "\"What's new\" after an update shows only the notes for the version you just installed."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed an issue where swiping the sidebar during the tutorial switched it away from your apps."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.3.3-internal.10.65",
+      "date": "2026-12-23",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.3.3 brings everything in 1.3.2, plus the changes below.",
+            "Daily Notes opens on a new page for today the first time you open it each day, then opens where you left off.",
+            "Drag any corner of a text box in Notebook to change its width and height at once."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "Tap \"No thanks\" to skip importing favorites during setup; Home no longer shows a pop-up about it, and you can still import them in Customization > System.",
+            "During first-time setup, Skip appears if you stay on an interactive step of the three-buttons lesson for 20 seconds, and Exit appears if you go back to the Start page.",
+            "Exit or skip right away when you open the tutorial from the Tutorial app.",
+            "Once you finish setup and the tutorial, update pop-ups can appear as soon as your unlocked tablet finds an update.",
+            "\"What's new\" after an update shows only the notes for the version you just installed.",
+            "Automatic updates check and finish more reliably while your tablet is asleep."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed an issue where swiping the sidebar during the tutorial switched it away from your apps."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.3.2-beta.10.64",
+      "date": "2026-12-21",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.3.2 brings everything in 1.2.4, plus the changes below.",
+            "If you came from SolOS 0.9.9, you'll also find a new Home screen, the quick menu and Notebook.",
+            "Import favorites from Niagara or another supported home screen app into the Home sidebar, during setup or later in Customization > System.",
+            "The Home sidebar now starts with ChatGPT, Claude, Reader and Notebook.",
+            "Select text with new handles, a magnifier and a redesigned toolbar.",
+            "Control music from the lock screen with a redesigned player and progress bar, even when your tablet has a PIN, pattern or password.",
+            "Tap a screen grab to crop it or mark it up, or pull its side tab to send it to your open notebook.",
+            "Turn pages with a page curl in Reader, and pinch to zoom Dynamic text.",
+            "Organize books into folders in Reader by dragging one book onto another, and find deleted books in Trash.",
+            "Dictate without internet on Daylight Keyboard, and say \"period\", \"comma\" or \"new line\" to add them.",
+            "Make your own clipboard collections on Daylight Keyboard, and keep your copied text and links after a restart or an update.",
+            "Share a chat from the AI overlay through the share menu, and choose from an updated list of models.",
+            "Uninstall most of the built-in AI apps if you don't use them, and reinstall them from the Daylight Store."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "The setup tutorial has a refreshed look and smoother pacing.",
+            "The Clock app has a simpler Alarms screen and can search for world clock cities without internet.",
+            "Hold the space bar on Daylight Keyboard and drag to move the cursor.",
+            "Undo or redo dictated text on Daylight Keyboard.",
+            "Import larger Noteshelf notebooks, with files up to 256 MB and results that look much closer to the original.",
+            "Use the Action button for screen grabs; Power and Volume Down together no longer take a screenshot.",
+            "Wi-Fi, Bluetooth and Settings always stay in the first three places on the right side of the quick menu.",
+            "Skip creating a Daylight account during setup, and choose your time zone more easily.",
+            "The \"pasted from your clipboard\" message is now off by default.",
+            "Scrolling, dragging and selecting text start with less finger movement.",
+            "Daylight apps now appear first in the \"Open with\" menu.",
+            "Interrupted app downloads in the Daylight Store can resume where they left off.",
+            "Tapping just outside the \"Install this update?\" window no longer closes it.",
+            "The sign-in page of a public Wi-Fi network now opens more reliably.",
+            "Beta builds no longer show a build version watermark on the screen."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed the four starting apps missing from the Home sidebar after an update from SolOS 0.9.9.",
+            "Fixed the AI overlay closing by itself when you sign in to Claude.",
+            "Fixed Delete copying a picture you just added to a notebook instead of removing it.",
+            "Fixed adding a Wi-Fi network overwriting a saved one with the same name and a different security type.",
+            "Fixed the share menu jumping when it opens while the keyboard is up.",
+            "Fixed Settings or the quick menu staying locked after the tablet recovered from a crash."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "1.3.2-internal.10.64",
+      "date": "2026-12-21",
+      "sections": [
+        {
+          "type": "new",
+          "title": "What's new",
+          "items": [
+            "SolOS 1.3.2 brings everything in 1.2.4, plus the changes below.",
+            "Import favorites from Niagara or another supported home screen app into the Home sidebar, during setup or later in Customization > System.",
+            "The Home sidebar now starts with ChatGPT, Claude, Reader and Notebook.",
+            "Select text with new handles, a magnifier and a redesigned toolbar.",
+            "Control music from the lock screen with a redesigned player and progress bar, even when your tablet has a PIN, pattern or password.",
+            "Tap a screen grab to crop it or mark it up, or pull its side tab to send it to your open notebook.",
+            "Turn pages with a page curl in Reader, and pinch to zoom Dynamic text.",
+            "Organize books into folders in Reader by dragging one book onto another, and find deleted books in Trash.",
+            "Dictate without internet on Daylight Keyboard, and say \"period\", \"comma\" or \"new line\" to add them.",
+            "Make your own clipboard collections on Daylight Keyboard, and keep your copied text and links after a restart or an update.",
+            "Share a chat from the AI overlay through the share menu, and choose from an updated list of models.",
+            "Uninstall most of the built-in AI apps if you don't use them, and reinstall them from the Daylight Store."
+          ]
+        },
+        {
+          "type": "improvements",
+          "title": "Smaller changes",
+          "items": [
+            "The setup tutorial has a refreshed look and smoother pacing.",
+            "The Clock app has a simpler Alarms screen and can search for world clock cities without internet.",
+            "Hold the space bar on Daylight Keyboard and drag to move the cursor.",
+            "Undo or redo dictated text on Daylight Keyboard.",
+            "Import larger Noteshelf notebooks, with files up to 256 MB and results that look much closer to the original.",
+            "Use the Action button for screen grabs; Power and Volume Down together no longer take a screenshot.",
+            "Wi-Fi, Bluetooth and Settings always stay in the first three places on the right side of the quick menu.",
+            "Skip creating a Daylight account during setup, or sign in right on the setup page.",
+            "The \"pasted from your clipboard\" message is now off by default.",
+            "Scrolling, dragging and selecting text start with less finger movement.",
+            "Daylight apps now appear first in the \"Open with\" menu.",
+            "Interrupted app downloads in the Daylight Store can resume where they left off.",
+            "Tapping just outside the \"Install this update?\" window no longer closes it.",
+            "The sign-in page of a public Wi-Fi network now opens more reliably.",
+            "Reader, Clock and View open faster, and more apps stay open in the background.",
+            "Software Updates checks for enough free space before it installs an update, and asks you to plug in before you start one yourself with the battery under 5%."
+          ]
+        },
+        {
+          "type": "fixes",
+          "title": "Fixes",
+          "items": [
+            "Fixed the four starting apps missing from the Home sidebar after an update from SolOS 0.9.9.",
+            "Fixed the AI overlay closing by itself when you sign in to Claude.",
+            "Fixed Delete copying a picture you just added to a notebook instead of removing it.",
+            "Fixed adding a Wi-Fi network overwriting a saved one with the same name and a different security type.",
+            "Fixed the share menu jumping when it opens while the keyboard is up.",
+            "Fixed Settings or the quick menu staying locked after the tablet recovered from a crash.",
+            "Fixed dark mode sometimes turning on at the wrong time of day when it follows a schedule."
+          ]
+        }
+      ]
+    },
     {
       "version": "1.2.4-beta.10.56",
       "date": "2026-12-13",
